@@ -37,7 +37,7 @@ Breakpoints: 800px and 600px.
 Project summaries are intentionally conservative; open each repository for its source code and full details.
 
 - LinkedIn: https://www.linkedin.com/in/avnish-kumar-049a90430/
-- website: https://github.com/aevnx/portfolio/edit/main/README.md
+- website: https://aevnx.github.io/portfolio/
 
 ## Visual style
 The portfolio uses a translucent glassmorphism look with blurred surfaces, soft gradients, floating decorative tech icons, animated hover states and highlighted buttons. The effects are CSS-based and adapt to mobile screens.
